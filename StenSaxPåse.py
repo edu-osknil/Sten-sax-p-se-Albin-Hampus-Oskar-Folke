@@ -22,7 +22,7 @@ class Rock():
     win = Moves.Scissor
     loss = Moves.Paper
 
-val = {"Scissor" : Scissor, "Paper" : Paper, "Rock" : Rock}
+val = {"scissor" : Scissor, "paper" : Paper, "rock" : Rock}
 playerName=input("Ange ditt spelarnamn -> ")
 
 def GetRounds():
