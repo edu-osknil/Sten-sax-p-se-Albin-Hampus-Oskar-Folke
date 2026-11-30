@@ -47,3 +47,7 @@ Flyttade mastermind och ordgissningen till egna repos och ändrade lite små sak
 
 Albin
 gjorde färdigt mastermind genom att bl.a. korta ner saker, förtydliga saker och fixade felaktiga funktioner från förra lektion. 
+
+30 november
+Oskar 
+Små bugfixar i mastermind.
